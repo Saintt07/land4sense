@@ -1,4 +1,4 @@
-# Land4Sense
+# Landslide4Sense
 
 ## Project Description
 
