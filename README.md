@@ -1,4 +1,4 @@
-# Land4Sense
+# Landslide4Sense
 
 ## Project Description
 
@@ -67,8 +67,7 @@ land4sense/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Saintt07/land4sense.git
-cd land4sense
+git clone --depth 1 https://github.com/Saintt07/land4sense.git
 ```
 
 ### 2. Frontend Setup
